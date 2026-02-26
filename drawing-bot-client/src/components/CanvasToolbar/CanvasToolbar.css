@@ -1,0 +1,89 @@
+.canvas-toolbar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.canvas-toolbar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background-color: var(--surface);
+}
+
+.canvas-toolbar button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0.5rem 0.9rem;
+}
+
+.canvas-toolbar__icon {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+
+.canvas-toolbar__icon-button {
+  min-width: 40px;
+  padding: 0.5rem;
+}
+
+.canvas-toolbar button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background-color: #9ca3af;
+  border-color: #9ca3af;
+}
+
+.canvas-toolbar__user-area {
+  margin-inline-start: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.canvas-toolbar__greeting {
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.canvas-toolbar__logout {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.canvas-toolbar__logout:hover {
+  border-color: #cbd5e1;
+  background: #cbd5e1;
+}
+
+.canvas-toolbar__status {
+  margin: 0;
+  font-size: 13px;
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+
+.canvas-toolbar__status--success {
+  background: #ecfdf3;
+  border: 1px solid #a7f3d0;
+  color: #166534;
+}
+
+.canvas-toolbar__status--error {
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+  color: #be123c;
+}
+
+.canvas-toolbar__guest-note {
+  margin: 0;
+  font-size: 12px;
+  color: #9a3412;
+}
